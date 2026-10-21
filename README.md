@@ -49,7 +49,6 @@ I enjoy building backend services, REST APIs, database-driven applications, and 
 - Developed REST APIs for image processing and AI-powered report generation.
 - Integrated computer vision models for object detection and semantic analysis.
 
-🔗 [View Repository](https://github.com/shashank0103)
 
 ### 2. SmartDocs — Document Intelligence Assistant
 
@@ -59,7 +58,7 @@ I enjoy building backend services, REST APIs, database-driven applications, and 
 - Implemented document parsing, chunking, embedding generation, and semantic retrieval.
 - Integrated retrieved document context with Gemini API to generate relevant, source-grounded answers.
 
-🔗 [View Repository](https://github.com/shashank0103)
+🔗 [View Repository](https://github.com/shashank0103/Scene-Solver)
 
 ### 3. LawGPT — Legal Reasoning and Document Generation
 
@@ -69,7 +68,7 @@ I enjoy building backend services, REST APIs, database-driven applications, and 
 - Built retrieval pipelines to provide relevant legal context to language models.
 - Integrated multiple open-source models for legal drafting and response generation.
 
-🔗 [View Repository](https://github.com/shashank0103)
+🔗 [View Repository](https://github.com/shashank0103/Lawgpt_website)
 
 ## 📊 Problem Solving
 
